@@ -1,0 +1,12 @@
+fastapi
+pydantic
+python-dotenv 
+sqlmodel
+uvicorn
+alembic
+psycopg2-binary
+typing 
+passlib
+jwt
+bcrypt
+pyjwt
